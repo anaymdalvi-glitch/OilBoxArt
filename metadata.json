@@ -1,0 +1,6 @@
+{
+  "name": "Dahimbe Farm — Packaging Dieline Studio",
+  "description": "Interactive 100 ml herbal hair oil folding carton artwork, precision cutting & fold marks, 3D box preview, and print specification studio for Dahimbe Farm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
